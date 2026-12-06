@@ -61,7 +61,7 @@ const gate = document.querySelector('#unpublished-gate');
 const password = document.querySelector('#unpublished-password');
 gate.addEventListener('submit', (event) => {
   event.preventDefault();
-  if (password.value !== 'past') {
+  if (password.value !== 'password') {
     document.querySelector('#password-error').textContent = 'Incorrect password. Please try again.';
     password.select();
     return;
